@@ -237,7 +237,32 @@ th button {
 
 .figure .value { font-size: 1.05rem; }
 
-.note, .slot { padding: 0.9rem 1rem; margin: 1rem 0; }
+.note, .slot, .newsletter { padding: 0.9rem 1rem; margin: 1rem 0; }
+
+.newsletter {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.newsletter-frame {
+  display: block;
+  width: 100%;
+  min-height: 320px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+}
+
+.faq {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.7rem 0.9rem;
+  margin: 0.55rem 0;
+}
+
+.faq summary { cursor: pointer; font-weight: 700; }
 
 .slot {
   border-style: dashed;

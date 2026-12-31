@@ -23,6 +23,8 @@ python3 scripts/build.py
 python3 scripts/check_counts.py
 ```
 
-GitHub Pages serves the generated files from the `main` branch root. The workflow in `.github/workflows/build.yml` rebuilds the site and checks that the committed output still matches the data.
+GitHub Pages serves the generated files from the `main` branch root. The workflow in `.github/workflows/build.yml` rebuilds the site and checks that the committed output still matches the data. After a successful Pages build, `.github/workflows/indexnow.yml` pings IndexNow with changed sitemap URLs.
+
+`data/site-config.json` holds the Google verification token, IndexNow key, and newsletter URLs. Leave `googleSiteVerification` empty until Search Console provides a token.
 
 This site is not legal, tax, or immigration advice.

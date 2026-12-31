@@ -1,0 +1,37 @@
+name: IndexNow
+
+on:
+  page_build:
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Submit every sitemap URL
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    if: github.event_name == 'workflow_dispatch' || github.event.build.status == 'built'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ping IndexNow with changed URLs
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.full }}" = "true" ]; then
+            python3 scripts/indexnow.py --full --wait
+          else
+            python3 scripts/indexnow.py --wait
+          fi
