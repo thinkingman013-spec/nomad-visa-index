@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "ads": {
+    "enabled": false,
+    "slots": []
+  },
+  "affiliates": {
+    "enabled": false,
+    "links": []
+  },
+  "notes": "Disabled. Do not render ads or affiliate links until this file is explicitly enabled."
+}
