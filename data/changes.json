@@ -1,0 +1,456 @@
+{
+  "source": "master-data.xlsx",
+  "tabs": [
+    "changes"
+  ],
+  "exported_columns": [
+    "date",
+    "country",
+    "change_type",
+    "what_changed",
+    "source_url",
+    "confidence"
+  ],
+  "rows": [
+    {
+      "date": "2025-02-28",
+      "country": "Bermuda",
+      "change_type": "closed",
+      "what_changed": "Work from Bermuda certificate closed",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas",
+      "confidence": "medium"
+    },
+    {
+      "date": "2025-03-15",
+      "country": "Croatia",
+      "change_type": "rule change",
+      "what_changed": "Stay up to 18 months with one extension inside it; 6-month wait before a new application (NN 40/2025)",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas",
+      "confidence": "medium"
+    },
+    {
+      "date": "2025-03-26",
+      "country": "Cyprus",
+      "change_type": "reopened",
+      "what_changed": "Applications accepted again; quota still applies (500 per Migration Department)",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas",
+      "confidence": "medium"
+    },
+    {
+      "date": "2025-04",
+      "country": "Kyrgyzstan",
+      "change_type": "opened",
+      "what_changed": "Pilot turned into a permanent digital nomad status (Cabinet Resolution No. 241, 30 Apr 2025)",
+      "source_url": "https://www.mappr.co/digital-nomad-visa-countries/ ; https://nomadyou.work/countries/kyrgyzstan",
+      "confidence": "medium"
+    },
+    {
+      "date": "2025-04",
+      "country": "Philippines",
+      "change_type": "announced",
+      "what_changed": "Digital Nomad Visa authorised by Executive Order 86; not operational as of Dec 2026",
+      "source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
+      "confidence": "medium"
+    },
+    {
+      "date": "2025-06-27",
+      "country": "Bulgaria",
+      "change_type": "law passed",
+      "what_changed": "Digital nomad residence permit created (income at least 50 minimum monthly wages a year); applications opened 20 Dec 2025",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://www.mappr.co/digital-nomad-visa-countries/",
+      "confidence": "medium"
+    },
+    {
+      "date": "2025-07/08",
+      "country": "Mexico",
+      "change_type": "threshold change",
+      "what_changed": "Visa guidelines: solvency counted in UMA-days (Official Gazette, 9 Aug 2025)",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
+      "confidence": "medium"
+    },
+    {
+      "date": "2025-09-20",
+      "country": "Moldova",
+      "change_type": "opened",
+      "what_changed": "Digital nomad status in force (Law 144/2025)",
+      "source_url": "https://www.mappr.co/digital-nomad-visa-countries/ ; https://nomadyou.work/countries/moldova",
+      "confidence": "medium"
+    },
+    {
+      "date": "2025-10",
+      "country": "Cyprus",
+      "change_type": "quota change",
+      "what_changed": "Annual quota reportedly doubled to 1,000 (sources disagree on the cap)",
+      "source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
+      "confidence": "low"
+    },
+    {
+      "date": "2025-10",
+      "country": "Portugal",
+      "change_type": "family rule",
+      "what_changed": "Law 61/2025 tightened family reunification timing",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas",
+      "confidence": "medium"
+    },
+    {
+      "date": "2025-11-15",
+      "country": "Antigua and Barbuda",
+      "change_type": "closed",
+      "what_changed": "Nomad Digital Residence discontinued (government notice)",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas",
+      "confidence": "medium"
+    },
+    {
+      "date": "2025-11-21",
+      "country": "Slovenia",
+      "change_type": "opened",
+      "what_changed": "Temporary residence permit for digital nomads introduced",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://www.mappr.co/digital-nomad-visa-countries/",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-01-01",
+      "country": "Spain, Portugal, Estonia",
+      "change_type": "threshold change",
+      "what_changed": "New index-linked thresholds: Spain €2,849/month (annualised), Portugal €3,680, Estonia €4,500 net (or €3,960 per other sources)",
+      "source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://wiki.private.law/en/digital-nomad-visas",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-01-01",
+      "country": "Taiwan",
+      "change_type": "extension",
+      "what_changed": "Extensions of up to 6 months, 2 years total per visit; spouse and children covered",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-01",
+      "country": "United Arab Emirates",
+      "change_type": "paperwork",
+      "what_changed": "Dubai asks for six months of bank statements instead of three",
+      "source_url": "https://www.mappr.co/digital-nomad-visa-countries/",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026",
+      "country": "Croatia",
+      "change_type": "threshold change",
+      "what_changed": "Threshold rose to €3,622.50/month in the 2026 recalculation",
+      "source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-01",
+      "country": "Colombia",
+      "change_type": "threshold change",
+      "what_changed": "Threshold tied to 3 × minimum wage rose after the 2026 minimum wage increase (≈23%)",
+      "source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-02",
+      "country": "Sri Lanka",
+      "change_type": "opened",
+      "what_changed": "Digital Nomad Visa launched: US$2,000/month",
+      "source_url": "https://www.mappr.co/digital-nomad-visa-countries/ ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-02-06",
+      "country": "Greece",
+      "change_type": "rule change",
+      "what_changed": "Law 5275/2026 repeals the in-country route; apply at a consulate",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-03",
+      "country": "Italy",
+      "change_type": "opened",
+      "what_changed": "Implementing decree reportedly published 2 Mar 2026; consulates accepting applications from about 18 Mar",
+      "source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
+      "confidence": "low"
+    },
+    {
+      "date": "2026-03",
+      "country": "Georgia",
+      "change_type": "closed",
+      "what_changed": "'Remotely from Georgia' no longer runs; visa-free stays of up to a year remain for many nationalities",
+      "source_url": "https://www.mappr.co/digital-nomad-visa-countries/",
+      "confidence": "low"
+    },
+    {
+      "date": "2026-04-01",
+      "country": "Albania",
+      "change_type": "threshold change",
+      "what_changed": "Proof of means changed (Decision No. 240): deposit and/or minimum-wage income",
+      "source_url": "https://nomad.watch/visas/nomad-visas/albania-unique-permit-digital-nomad",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-05",
+      "country": "Iceland",
+      "change_type": "closed",
+      "what_changed": "Long-term remote-work visa lost its legal basis (new Visa Act No. 37/2026)",
+      "source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://www.mappr.co/digital-nomad-visa-countries/",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-06-30",
+      "country": "South Korea",
+      "change_type": "rule change",
+      "what_changed": "F-1-D made a regular scheme; income tiers 1×–2× GNI; up to 3 years",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-07-06",
+      "country": "Paraguay",
+      "change_type": "rule change",
+      "what_changed": "Remote workers become a solvency category for permanent residence (not a nomad visa)",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-08-31",
+      "country": "Thailand",
+      "change_type": "paperwork",
+      "what_changed": "DTV applicants add proof of permanent residence and a criminal-record certificate",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://www.mappr.co/digital-nomad-visa-countries/",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-11-01",
+      "country": "Malaysia",
+      "change_type": "paused",
+      "what_changed": "New DE Rantau applications closed 1–30 Nov 2026",
+      "source_url": "https://wiki.private.law/en/digital-nomad-visas",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-11-19",
+      "country": "Spain",
+      "change_type": "threshold change",
+      "what_changed": "2027 minimum wage set (RD 1013/2026): nomad bar about €3,000/month from 1 Jan 2027 (arithmetic)",
+      "source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-11-23",
+      "country": "Ecuador",
+      "change_type": "threshold change",
+      "what_changed": "Basic salary set at USD 500 from 1 Jan 2027, which would raise the floor to USD 1,500/month (formal agreement reportedly pending)",
+      "source_url": "https://nomad.watch/visas/nomad-visas/ecuador-digital-nomad-visa",
+      "confidence": "low"
+    },
+    {
+      "date": "2026-12-01",
+      "country": "Malaysia",
+      "change_type": "threshold change",
+      "what_changed": "Tech-role floor US$36,000/year (was US$24,000); up to 48 months total (was 24); tax proof for renewal",
+      "source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://wiki.private.law/en/digital-nomad-visas",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-12",
+      "country": "Portugal",
+      "change_type": "upcoming",
+      "what_changed": "Planned 2027 minimum wage €970 would lift D8 bar to €3,880; not confirmed in force",
+      "source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://www.mappr.co/digital-nomad-visa-countries/",
+      "confidence": "low"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Barbados",
+      "change_type": "expiring",
+      "what_changed": "Welcome Stamp approved only until 31 Dec 2026; no extension found as of 10 Dec 2026",
+      "source_url": "https://www.mappr.co/digital-nomad-visa-countries/ ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
+      "confidence": "medium"
+    },
+    {
+      "date": "2027-01-01",
+      "country": "Vietnam",
+      "change_type": "upcoming",
+      "what_changed": "Remote-worker pilot announced from 1 Jan 2027",
+      "source_url": "https://www.mappr.co/digital-nomad-visa-countries/",
+      "confidence": "medium"
+    },
+    {
+      "date": "2027-01-01",
+      "country": "Azerbaijan",
+      "change_type": "upcoming",
+      "what_changed": "Digital nomad status for tech workers announced from 1 Jan 2027",
+      "source_url": "https://www.mappr.co/digital-nomad-visa-countries/",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026 (mid)",
+      "country": "Seychelles",
+      "change_type": "unclear",
+      "what_changed": "Workcation program reportedly wound down; not confirmed officially",
+      "source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
+      "confidence": "low"
+    },
+    {
+      "date": "undated",
+      "country": "Nepal",
+      "change_type": "announced",
+      "what_changed": "Program proposed but not open",
+      "source_url": "https://www.mappr.co/digital-nomad-visa-countries/",
+      "confidence": "low"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Spain",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: €2,442/month in 2026 (200% of monthly SMI €1,221). Previous: €2,849/month in 2026 (200% of minimum wage, annualised)",
+      "source_url": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+      "confidence": "high"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Italy",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: 3 × the minimum income for exemption from healthcare contributions, per year; consular estimates vary. Previous: ≈€28,000/year gross; some consulates cite ≈€24,789–25,000",
+      "source_url": "https://www.integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/3835",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Estonia",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: €3,960/month (€132/day), evidenced for the previous 6 months. Previous: €4,500/month net (job4travelers, Mappr) vs €3,960/month = €132/day (private.law, nomadworkguide)",
+      "source_url": "https://www.e-resident.gov.ee/blog/posts/faqs-about-estonias-digital-nomad-visa/",
+      "confidence": "high"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Czechia",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: 1.5 × the average gross annual salary announced by the Ministry of Labour and Social Affairs. Previous: CZK 73,823/month (1.5 × average gross salary; valid 1 May 2026–30 Apr 2027)",
+      "source_url": "https://www.mpo.cz/cz/zahranicni-obchod/ekonomicka-migrace/programy-a-projekty/program-digitalni-nomad--275277/",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Romania",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: 3 × Romania's average gross monthly salary, for each of the 6 months before applying and for the visa period. Previous: 3 × average gross monthly salary; ≈RON 27,600–30,000/month (sources differ)",
+      "source_url": "https://eviza.mae.ro/SupportingDocuments",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Latvia",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: €4,538/month (2.5 × previous-year average monthly gross salary). Previous: €4,538/month (2.5 × previous-year average gross salary), per PMLP Latvian page",
+      "source_url": "https://www.pmlp.gov.lv/en/receiving-long-term-visa-remote-work",
+      "confidence": "high"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Moldova",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: 3 × the forecast average salary for the current year, per month, over the previous 6 months. Previous: MDL 52,200/month for 2026 (3 × forecast average salary)",
+      "source_url": "https://igm.gov.md/en/imigrare/sederea-provizorie/munca/cererea-privind-acordarea-prelungirea-dreptului-de-sedere-in-scop-de-nomad-digital-precum-si-lista-de-acte",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Slovenia",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: Monthly funds of at least 2 × the average monthly net salary in Slovenia. Previous: €3,377.10/month (2 × average monthly net salary, August 2026 figure)",
+      "source_url": "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Bulgaria",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: 50 × minimum monthly wage for the previous calendar year, gross; for 2026 applications: 50 × BGN 1,077 = BGN 53,850/year (≈€27,533/year). Previous: 50 minimum monthly wages per year: €27,533/year on the 2025 wage, or €31,000/year on the 2026 wage",
+      "source_url": "https://mvr.bg/sdvr/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE/%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B8/%D0%BE%D1%82%D0%B4%D0%B5%D0%BB-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Mexico",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: San Diego consulate 2026: US$4,510/month for the previous 6 months, or US$75,950 monthly balance for the previous 12 months. Previous: Consulate-specific: USD 4,500/month after tax (Orlando 2026) or MXN 83,640 (Washington)",
+      "source_url": "https://consulmex.sre.gob.mx/sandiego/images/visasingles2026/5a_Temporary_Resident_Visa_-_Economic_Solvency.pdf",
+      "confidence": "high"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Ecuador",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: 3 × basic unified salary per month (previous 3 months), or 36 basic unified salaries per year. Previous: US$1,446/month (3 × USD 482 basic salary, 2026)",
+      "source_url": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-rentista-trabajo-remoto-visa-nomada",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Barbados",
+      "change_type": "status recheck",
+      "what_changed": "Status remains active on 31 Dec 2026 and the official application page is still available. Official approval runs until 31 Dec 2026; no official extension into 2027 found. Recheck on 1 Jan 2027.",
+      "source_url": "https://www.tourism.gov.bb/News/Press-Releases/Barbados-Welcome-Stamp-Statistics",
+      "confidence": "medium"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Aruba",
+      "change_type": "status change",
+      "what_changed": "Status changed from active to visitor promotion: One Happy Workation is a tourism promotion on an ordinary visitor stay. Row retained.",
+      "source_url": "https://www.aruba.com/us/one-happy-workation",
+      "confidence": "low"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Saint Lucia",
+      "change_type": "status change",
+      "what_changed": "Status changed from active to visitor promotion: extended visitor stay promotion, not a dedicated nomad visa. Row retained.",
+      "source_url": "https://stlucia.org/en/blog/working-remotely-from-saint-lucia-planning-a-longer-stay/",
+      "confidence": "low"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Indonesia",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: US$60,000/year; also bank balance of at least US$2,000 for the last 3 months. Previous: US$60,000/year",
+      "source_url": "https://ngurahrai.imigrasi.go.id/web/wp-content/uploads/2026/10/e33g-visa-guide-en.pdf",
+      "confidence": "high"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Taiwan",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: US$20,000/year (ages 20–29) or US$40,000/year (30+), or a digital nomad visa from another country; plus average bank balance of at least US$10,000 over 6 months. Previous: US$20,000/year (ages 20–29) or US$40,000/year (30+)",
+      "source_url": "https://www.boca.gov.tw/fp-158-7718-c0382-2.html",
+      "confidence": "high"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "South Korea",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: KRW 52.57M–105.14M/year (1×–2× 2025 per-capita GNI), by age and region, effective 30 Jun 2026. Previous: 1× to 2× GNI per capita by age and region (≈₩52.4M–₩104.8M/year)",
+      "source_url": "https://overseas.mofa.go.kr/us-dallas-en/brd/m_23691/view.do?seq=10",
+      "confidence": "high"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Sri Lanka",
+      "change_type": "verification",
+      "what_changed": "Family rule corrected from official source: Additional US$500/month for each dependent if there are more than 2 dependents. Previous: +US$500 per dependent",
+      "source_url": "https://www.immigration.gov.lk/content/files/visa/digital_nomad/Digital%20Nomad%20Visa%20Category.pdf",
+      "confidence": "high"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "Kyrgyzstan",
+      "change_type": "verification",
+      "what_changed": "Income entry updated from official source: At least US$5,000 income over the previous year, plus at least US$3,000 in a bank account. Previous: No income minimum",
+      "source_url": "https://mlsp.gov.kg/ru/2025/12/16/v-kyrgyzskoj-respublike-zapushhena-elektronnaya-platforma-dlya-podachi-hodatajstv-inostrannymi-grazhdanami-na-prisvoenie-statusa-czifrovoj-kochevnik-digital-nomad/",
+      "confidence": "high"
+    }
+  ]
+}

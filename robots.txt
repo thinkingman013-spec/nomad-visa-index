@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thinkingman013-spec.github.io/nomad-visa-index/sitemap.xml
