@@ -29,9 +29,16 @@ def main() -> None:
         if f'data-country="{banned}"' in html:
             raise SystemExit(f"{banned} should not appear in homepage listings")
     config = json.loads((ROOT / "data" / "site-config.json").read_text(encoding="utf-8"))
-    if config.get("googleSiteVerification"):
-        if 'name="google-site-verification"' not in html:
-            raise SystemExit("Verification token is set but the homepage meta tag is missing")
+    raw_verification = config.get("googleSiteVerification") or []
+    if isinstance(raw_verification, str):
+        tokens = [raw_verification.strip()] if raw_verification.strip() else []
+    else:
+        tokens = [str(token).strip() for token in raw_verification if str(token).strip()]
+    if tokens:
+        for token in tokens:
+            tag = f'<meta name="google-site-verification" content="{token}" />'
+            if tag not in html:
+                raise SystemExit(f"Homepage is missing verification tag for {token}")
     elif 'name="google-site-verification"' in html:
         raise SystemExit("Homepage emits a verification tag while the token is empty")
     key = (config.get("indexNowKey") or "").strip()

@@ -227,11 +227,13 @@ def layout(
     prefix = rel_prefix(depth)
     canonical = page_url(path)
     config = load_config()
-    verification = (config.get("googleSiteVerification") or "").strip()
-    verification_tag = (
-        f'<meta name="google-site-verification" content="{e(verification)}" />'
-        if verification
-        else ""
+    raw_verification = config.get("googleSiteVerification") or []
+    if isinstance(raw_verification, str):
+        tokens = [raw_verification.strip()] if raw_verification.strip() else []
+    else:
+        tokens = [str(token).strip() for token in raw_verification if str(token).strip()]
+    verification_tag = "\n".join(
+        f'<meta name="google-site-verification" content="{e(token)}" />' for token in tokens
     )
     robots_tag = f'<meta name="robots" content="{e(robots)}">' if robots else ""
     crumb_html = ""

@@ -25,6 +25,6 @@ python3 scripts/check_counts.py
 
 GitHub Pages serves the generated files from the `main` branch root. The workflow in `.github/workflows/build.yml` rebuilds the site and checks that the committed output still matches the data. After a successful Pages build, `.github/workflows/indexnow.yml` pings IndexNow with changed sitemap URLs.
 
-`data/site-config.json` holds the Google verification token, IndexNow key, and newsletter URLs. `googleSiteVerification` is set from the Search Console HTML tag for this property.
+`data/site-config.json` holds the Google verification token, IndexNow key, and newsletter URLs. `googleSiteVerification` is a list of Search Console HTML-tag tokens. Each token is emitted as its own meta tag.
 
 This site is not legal, tax, or immigration advice.
