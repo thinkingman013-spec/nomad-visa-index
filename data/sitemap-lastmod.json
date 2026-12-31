@@ -1,94 +1,94 @@
 {
   "https://thinkingman013-spec.github.io/nomad-visa-index/": {
-    "hash": "96f1b25b1a407290afd0be1674db2b992e87af8ddfc374f54d680b209ff2eb6c",
+    "hash": "92de4668cb0a0c0103db1939293c6fef67f7a63bc12dff89767adee8abe433e0",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/about/": {
-    "hash": "59a2c2eb59821c470620421ff6585da166289e16e3e85b5e175cf7f97adb56cb",
+    "hash": "cc5f53ccd5ce9a1c045e477167bc0e7ce9dabe25c73132facaeb27cbdbbb595c",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/advertise/": {
-    "hash": "514c5845c8fbae93b02d95d8e74f3c8205d508dc742ac1568d65f5cd42afb616",
+    "hash": "51b5625c3008d3c95a6c00cf21ed0736db0834b0a2af11df617eee2b6540f9b7",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/": {
-    "hash": "cdcda68f371e4cbf6cc4da42bddfa69a953930bc8f3b6fee8149e0f919a9600e",
+    "hash": "6dd9e9cfe55b9085155b0f3d3a40e8e7d35663584b647a21e9c94fcd897db94e",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2025-02/": {
-    "hash": "4150692846e22b9ca7f3f21df92df33df2c41ec58b16c992388ad37eacf2b770",
+    "hash": "c373514afc461f3c027bb186e77baea45665a13b2776418a6f251b109384f368",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2025-03/": {
-    "hash": "d0bd0842c5b9bc5c46370a547e20fe25c915e548d09b2c37d21c27094ca330e7",
+    "hash": "d65fdc8863bcd8a5f291e2f6b8b08b00b1d7c6cdedf5fc94ca58fac16b21b7aa",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2025-04/": {
-    "hash": "f601b2f3e118ce7093b0b545af79e34eedb921931503034f8655e84594b0fcba",
+    "hash": "adeb819f5621960b20c81059aeb598b05c8cb0add44e078a3b4cea7590cd17d3",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2025-06/": {
-    "hash": "04b304870e8cba22c06c1b464110d400cf208983075bf6647b5076980370b929",
+    "hash": "6cd806e88a7c025f78d5897454fa645a979025d2f15e3805a942f88fa8534fc8",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2025-07/": {
-    "hash": "2348726f4645b6addeb65f0c7d2f209ca5121883d3c942204443ae9c2c83f7af",
+    "hash": "1b447406404a613de314f10c365c1877009df9a0f2e006b517744788ccb3ef08",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2025-09/": {
-    "hash": "ee8a5ff653a3bc9ae4ce975190391f31b6e07f7cb5f92a669238819518643370",
+    "hash": "c9a317edaf2bc86624fd81e3ad6b2036e48cfd0e3eec709588c83314fb2a72e3",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2025-10/": {
-    "hash": "55239aaa5f4f9fbafbfe4475907bc13484f174b46610a02d890b2d137a69cdb5",
+    "hash": "42dea5c94725c0204cf0dfb69524a26c01f5f30f6be4fd095a763a67a59282ac",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2025-11/": {
-    "hash": "d636e4067b60794c17ff0202711309c68bc7a9a06d4e934aee2979ee92b86959",
+    "hash": "ba0666efd49e55d6e2180f700061c42c3da7c4c14ee5db313e975b23f389a973",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2026-01/": {
-    "hash": "31fe7e5a1a73a160e0112c134ccd2068fcf9d1ba7e31d6114df84ee9630029ab",
+    "hash": "79bbd845df402e8ea179a363ebf1b26308864f2163e7bff5fdfc72be458560ef",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2026-02/": {
-    "hash": "b735275cf378e1897b1c480678bb642dcb9c61fa74e20cc87ab4885faabf7335",
+    "hash": "148e0f471e0486bbf133c9c5ef807d88970ac52e8dd0dde9e1d21073c549b2fa",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2026-03/": {
-    "hash": "606857d7d526113be7a9862acd5db36655e9a3c10127a348c044e4527f5c8c35",
+    "hash": "70bd5baf579a92c9c4951aba2babd52d63415b238e9d6164f4f358419635839e",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2026-04/": {
-    "hash": "c99bd8270e3946fc6bf5967c74e0fc80244e7e6e1f173cfaa2dda44b791948c1",
+    "hash": "50911dc79b0073b6d666a1051c24b1f854a977a373b457e4fcf2b2282645819a",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2026-05/": {
-    "hash": "cdc04f31ffe6f956e516af062113a4a241badf52bf6bd9be39abf8073955f7ad",
+    "hash": "4657386db14a4d9e87b7de9f34557939388222f875215a6d2106bccf40544c30",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2026-06/": {
-    "hash": "a1e753c71170f030099dc722803e158271605b6d499d6ee70d1890568880b3fb",
+    "hash": "7579183ca7be326a55c6c9d61afbdc84560fb53045940092981d2d1df3fa49d0",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2026-07/": {
-    "hash": "d40c5398a18afa7b1781b1281fda6274940cb412501b8ebcb6d8f666657831af",
+    "hash": "6b296c6345daf8ddc79fda80e0c7462a79a73e5a54247f4417441c226ddce911",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2026-08/": {
-    "hash": "420f88bcbedc8aedb60fe6b77982e317afebea4dee8e554f4d9e2bbe28f68112",
+    "hash": "5283b8cc39b0c23768b18c7049503812526a8fa5174d4c474a9b515305063543",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2026-11/": {
-    "hash": "d190580a4b90f800cdf851152637709f29b73baa296f884d5af452bbd0b5bc98",
+    "hash": "f438d5eec2b8f58ca6f12d945d94bffff71e7d343d0485b9f79381ae3cf476e1",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2026-12/": {
-    "hash": "f127727d1bf80d045edd2b121282fb773c2b6e314f766e47b5ab0808f3fc7a68",
+    "hash": "0fe2407e64992b85a80c4432961a05d428dac43c459a1777028ae7b98347e57a",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/2027-01/": {
-    "hash": "81db40c0275c50dba36678d9c9f535a04d1cf0cca3daeac7b6ef71d6df7dfc54",
+    "hash": "b3596c734f60a398f8787fbf55fa02f98ab590e85127358dac09b290bacc130b",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/changes/feed.xml": {
@@ -96,367 +96,367 @@
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/cheapest-digital-nomad-visas/": {
-    "hash": "b671581e5b89b3297e6ca2427f901aec124292693af49ece299b4972504df3e3",
+    "hash": "9a003c4f8bca9ad51e553864680dee1c3938d7bb55690281cc1c7e77c9df94d7",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/": {
-    "hash": "0be193c3009128cd1797476ef6196ebf3624b2b6f3b698509149c081fc79bea2",
+    "hash": "d7325c9a704b7979bb9d1959921e69ce9932327a489ab9ed3a5ff27173abfc19",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/barbados-vs-dominica/": {
-    "hash": "bf20566608acd3177255107ecc31ce31d24368dc91b05d075caed1899b4aaa48",
+    "hash": "2b4e93cd86cc08c46a0ba634d06ac6fa72bf681ba5f727efe7fce64ce1ba1b5b",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/brazil-vs-argentina/": {
-    "hash": "9d4424b1a42f7fcf965a5be9ae241ecbbcebdaac93756af2a0b215e297207b47",
+    "hash": "7731df9256258aad31b8d85609a97087847fde533b620fd1849d149b48c62763",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/costa-rica-vs-panama/": {
-    "hash": "81f36f3742bc74523685b837411b40a67d5a120fd069bf13fc72161c62b3bc00",
+    "hash": "404e031b55721829b4ffc593e2defcae09dcffa40bed4461902a8e4da7ca7768",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/croatia-vs-greece/": {
-    "hash": "e43b8de6115b1063b7f8dce662963025eb305d2f1e4fb4a12e258dd176fdcda1",
+    "hash": "cd53de058fb415dc682b1136b59c104ec0aa6683e928f53f4c5fd418c98c7e17",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/indonesia-vs-thailand/": {
-    "hash": "07c34d8732a438bb0cb71325d2d3f7d7ad013ae70df4ea8ead3743db3c2d7976",
+    "hash": "4c9913c7e0387c7d55cbc520ae569e317500bb280d3604a034ca66707d8a9c78",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/japan-vs-south-korea/": {
-    "hash": "2748b503730b8f0f138bb887b5685e2dfa843414d334bc1d9eb06aa37f7f8fbb",
+    "hash": "3c36b035e9209acf8e83d9d5985783202a99fab30a2fe370c0d8808aa79bbb95",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/malaysia-vs-indonesia/": {
-    "hash": "236ef4c3ce99bb2de1dd801f60d8d5b6b870036343cd6b618dbca7669f693904",
+    "hash": "23044f7e0cbfdaf052e59a11799c27f55932edc62251e8c9165478bb27501f9d",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/mexico-vs-costa-rica/": {
-    "hash": "8cafbb9815fbae4b6da8c2014d9d9f777a0e8949001e5c9889ed882df4804d65",
+    "hash": "5ea147db531caa447c128691b0bf9fb7d11a5a0636af39157d45e252cc76c74b",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/portugal-vs-greece/": {
-    "hash": "d8560ef019c8bd9c31acf58a09c3ea4ee6e2a246163b4c38b1053d8b2be547c7",
+    "hash": "a5e562622257842a855d36402ee632f63266117b877231fc2b2413b971f6b52f",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/portugal-vs-italy/": {
-    "hash": "220a959dbf1c602e4105611fe54cb765be9b9ab0bcf297ef0719e69311ae1cd9",
+    "hash": "c51fcf9ddad742f63c8845c2f866047701fe85b5d584fc9f0964a2e3f944b3be",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/spain-vs-greece/": {
-    "hash": "8da01ac2cf3f4df9d543ccbcfaee992ae45e5ff0f7984430088dac2af3695186",
+    "hash": "3c1b6c57532073b6cc8dc78a879b8f7eec53c3d1058cb3ce655c004906211865",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/spain-vs-italy/": {
-    "hash": "baaf01511f1e27c0386638c48878a7acd420459d5d3e4836792bf2610b322fcb",
+    "hash": "a10a4648d8d5bed0b7cf74b38eb0f3fc4a3b26b71a368793035ebbf7bb7c5e22",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/spain-vs-portugal/": {
-    "hash": "40905fffbdc81414d0f5944c18ae54d9c6959fd0b9f356bbef320640f2cc5a47",
+    "hash": "b010a4a04ac37f2d0ffb27e9a76ed970282a23de45eee93b1eb995a1cf4818d6",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/compare/thailand-vs-malaysia/": {
-    "hash": "872127c841de69af97ebf651b2d969980e146f17b4032c6c8d1ca3256c839b47",
+    "hash": "07b83b7d10eb18ece46f5efd18fcb5ba4ad076f78c2adf35ae89039ff6cb4cef",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries-with-digital-nomad-visas/": {
-    "hash": "aa26a116d149835acf5edf2d2e7fb475880602acaf6728b800be1c145df328f3",
+    "hash": "a32a663fc13a92c52030fcc605d896c2c757f68b3b4e569f329e652b6bedc841",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/albania/": {
-    "hash": "06e9ce93ff0b81dd94ca90f389a7ab4df7041770eadf8819908720f3ec81a39d",
+    "hash": "e8c9b8012bdf7027867f181a0f95834a5074feb89cfabac438ca19f988c235b2",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/andorra/": {
-    "hash": "4c711ea2f1b6df6abf158ee99f74f51925b99223e9f10dc8fead0339a9da023e",
+    "hash": "ae4b575f8a0dda498f9249f8292a329fffe2d2ea3195f0165779311c74cc6437",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/antigua-and-barbuda/": {
-    "hash": "f0593bf12b565ce96516a9de739289730bc152459c56cdc83c5b74a4e6289362",
+    "hash": "f8f9d40c23f682a0521f2f7d2115b9630273a71b1d5ca3e6e82ac7dd81e58c86",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/argentina/": {
-    "hash": "905e48035475e392a771c37dd272c3b05fc997e4501fe9f13936893293ca8473",
+    "hash": "118fea0fff0079f10fccc7edba391b27dc586ed887e87cb5c2f289e3d400b8da",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/azerbaijan/": {
-    "hash": "1fd3569588c9efacc32f797e44457644d4007c0316a165984e163adc94785756",
+    "hash": "942675917459e96b3d5df281fab198384a46ec7a5f2256bd4f68e9aa5c2929a4",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/bahamas/": {
-    "hash": "c32ee3961e96e6bd5a15ecd8bb773be618d5e66dc4b2ef5de89cf9f7dc7a8841",
+    "hash": "12af51c177f0ce869171e5ab91a144c90d059053bad984cedc3f1ecaf3386bad",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/barbados/": {
-    "hash": "9ea86195b27c11a435283aff77f1824b1970f0c0c9a4c59a57cc866221084120",
+    "hash": "3562f5296fd99c2ae5f9a6b82daa32af5221587aa9c59908de82e9226362d6b7",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/belize/": {
-    "hash": "c7c9c5e962e37b0204007ffe0c1893237a9464efd255551858edbfb92cdb0ec3",
+    "hash": "191852276de2322c08d6fac137988e04096879ca3115894343400167d223563c",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/bermuda/": {
-    "hash": "352c23570567fda3b8b73d072e632174aab11b5dd586b520ae487d7456e12507",
+    "hash": "51e650175c45e54eb5b1fcc5285b60cc9ad8417cd9ccca68c69e1ef0f1aa0c13",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/brazil/": {
-    "hash": "712bd0e6d11127903bb636daaeb90364a5a5900b91f9d943fa309d5fc341765f",
+    "hash": "de7947dc625daf9a711e744fa4d7035528c3e038fd023d40307e2440218ee7e0",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/bulgaria/": {
-    "hash": "4b885fc286a90cdcdedbd89c9965f9c6ca9d13dfaed9f0cc1f3da15430681611",
+    "hash": "e85e854f02dc65ed24ed2bb8e64338bd833786a1489271c4f00dece3a0dfe50b",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/cabo-verde/": {
-    "hash": "db63babe86bb204f82eafd9b70d48c948adb9808c8aad3867d27b201d8d67ca8",
+    "hash": "56326fe82c8334765ba4f9d7bad739c03859a165779f12274d100ae8e4c6ae3c",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/cayman-islands/": {
-    "hash": "3f64de46afaaff12880ea724cb0c779ebd620ce88493b74fa08357b944a0eacb",
+    "hash": "e7e8580c158af43db8c8ef96436431832ae360acfc414bc192e1d11e23075f88",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/colombia/": {
-    "hash": "72b85c037b3675e36aad1c9f6885d9068b9a95d1859f07a6185713dbc0560382",
+    "hash": "fb3b68de734ec0100263f974cc5555e1bc58ff1f446a95405349bd10739ab23a",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/costa-rica/": {
-    "hash": "29c04ab3b77747b67599195df8c9397973263750db6b2d73d6fad994bc0bfb4b",
+    "hash": "6fa2100308e0b0316e10e906ca40abe6c5b778da9ed8486d3206f008b4167baa",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/croatia/": {
-    "hash": "3bcef64dbff8dc862e69447ffc6a3d0c34e5061df370b063f56cb9d7c3ed1e11",
+    "hash": "f56bfd8a2d88b1b8b9d6450a7aad97e3484abd0bcdc4b1967a87d23ff8dcbbef",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/curacao/": {
-    "hash": "2da0a80b0d33fb0bbbc50f81c94fa29f16bddcea3b71a8602e134c9e6bd8cb67",
+    "hash": "c7d59f733296a52ea36dcfb119c93dbd7c54897b122ac8ca5e40130533ff8c43",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/cyprus/": {
-    "hash": "028c27bb0a200dc42d2c7ec7556fd5d2213c9ac1d44d9434123604de81c12507",
+    "hash": "5c338d51e98305ef34ec101f78d61395dc4b251314d952f0c0946c0faf359d88",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/czechia/": {
-    "hash": "558098800580caacfea807b6813d4e8be658c8e7c8c296f84bf8af49ad006be7",
+    "hash": "21f861661cee4fc1bec66ce55a0c7ed8a62569c848c740f0b44a5d2596bcd5c6",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/dominica/": {
-    "hash": "d3271b3d9165e8e9380228ecc890cf5964301a0358880e7a141494bb8886e905",
+    "hash": "0dd63252b8b9147a015b7f5be65ee267d01b0cc3f7e8a30860f16e0138c2f1ab",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/ecuador/": {
-    "hash": "b6dfde70acf389ccc3422e53afb019ff5f655a9baa1f082dbff74781d266347b",
+    "hash": "2628dfa19bbdd6bf59b24883eb2455a669df990f5f4a274b502a620e9778547b",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/estonia/": {
-    "hash": "db2a5646895e8015d9db371e01c7b049c4ecb65be410aaf0a51446e3da871ca6",
+    "hash": "db6c4b5781449aaae709b233a7f2ce4d596a593d84337a49ddd4cb4126f0d89f",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/greece/": {
-    "hash": "f5558ac9bca904fd89707309d663dc39683968586e6497aec46ce8aeb0c90f16",
+    "hash": "cb1de98b0e2f08cf3ea2d7f42fea00d05c4e2a118b2887f7c2ff27f982405468",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/grenada/": {
-    "hash": "590ce69cb9b49d215dcc0488b3d50f2c717926b5cad7ed4d20536de8cd4076cb",
+    "hash": "96fb37281577ca918fdf190ca75780e277ecc02697893294da24ccbaf973ccd5",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/hungary/": {
-    "hash": "3cfb7fba77a90e817bbbb47400f537e78b5c6e26b3eb57e04c58db992d1e8306",
+    "hash": "4419c523a9fce7239740840de08670ac3b4998b7e6604e32d3e7488761257ed0",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/iceland/": {
-    "hash": "d2ad042162ec6393b7b7fe1452062ae2440524d4ab400732fa1dac4b99b54eb5",
+    "hash": "0302525f6f88fbe9d07e967139f99580c567e9de6465ddba255d3de33f8ce796",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/indonesia/": {
-    "hash": "214646b71fdf0cc24e81af18ebd25f83796c878905d539a5e866fe1dee522b37",
+    "hash": "be73e88e9df5bed1d15536028ca4598661d9365ba192a33544b7d2a09e2c7720",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/italy/": {
-    "hash": "ca84f9864b9552c3c35c8248d48f77ef7abf4111f433bc9cdca8cff8098fad02",
+    "hash": "56ccd4499d87753fc79fc2adc8c78056b2e41b30bd458706a7d5a1975228bdd4",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/japan/": {
-    "hash": "7d555adc630d1a6b55475b5eb26014021aa60ce6b12fbff2b2ba1fed90e81450",
+    "hash": "f9c24ecb110da47d1e020c2677b361e443e980c40f879db68da11a7549363bbe",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/kenya/": {
-    "hash": "5ce371ef701b91c72f6c33d3adeb47b97f097f511aeb0082042d1bf4e4c566e0",
+    "hash": "53618c25e86dae94a822678325d68d5d4c37a02f11a0443171872fd461871592",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/kyrgyzstan/": {
-    "hash": "c986722ed5619fb1d03ab3b076b7c827c98fcca18d502320c1499940e5160e8d",
+    "hash": "fac630b89ebbaee3124240411f312619eb3efe0d22fe1dbed712c996380a5e14",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/latvia/": {
-    "hash": "1ac993d54d4b95d316997b25ce7af51a4bebd496e4eaa074d1ec4b4157baf778",
+    "hash": "d2c68235608e38db733fbce9e24a11fb9ec2cd1abe6ea767570b272ff02a0721",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/malaysia/": {
-    "hash": "8a6007dc71cc4859736c9f09f31fdc11414a266a1cdd50a40ea90f4c2fceb5ec",
+    "hash": "6475747a63c654900c244c9458c50370edae4739188b3ff40466f84d0dbbedd4",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/malta/": {
-    "hash": "828dff6982436ffa91d6cae516014df6c10c1885800476d369a336c1ccb57b62",
+    "hash": "cc0cefee22de89c9761133e273ed9d0a14c05b5e7684c067761f666c50deeb0d",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/mauritius/": {
-    "hash": "56a465fcf7d49a9756e5dc11e669e90a87b0268fe378099997c9bfaf18cf5a8e",
+    "hash": "564cbf5b3a7a485f2fc301e1a2e4015ec06dbb42cc0104e51c5903844919bfc3",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/mexico/": {
-    "hash": "dac25729b592f62699a3af91475aac750fe107e1fa45bdf30aa0ef6dd19db85c",
+    "hash": "139fc4f726e81aff9bd182d52d136881d48e6bf355ff8ad401ab0b6eaed34fc5",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/moldova/": {
-    "hash": "497ff6e86018e9e66caa55da47e78fc529655f2701a9356eb7b912be59e0a78b",
+    "hash": "880b73a5aa6b3dcd387c3b3c94dc8b1ba69fd5a9d396989cd0d232f01ca6b2b4",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/montenegro/": {
-    "hash": "06d45c8bd34049126a3757adde5b473f3ad491e61fe7ac63cfbda50d0441ec61",
+    "hash": "0c96ab4ea69bfd561543b45ba0fd26412bf67aa812f22d267d3d9bfeb5e9cafd",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/montserrat/": {
-    "hash": "0895a5c0275e6c12c880b1eeaca0a40b4074d9824969ec8faeb862d6883c7ebc",
+    "hash": "76d15ce0ad85ae8830bc88194d32613006cc6b23c7e355ded34150f9cdfaf686",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/namibia/": {
-    "hash": "b075dc4610673f69baead1002f986745e0671e4199b7f6cd8c9e607fe8b2031d",
+    "hash": "1ebc1a5ef660490c1ed430ab5e8bda661bda5a958ecdae3f1196b851ae70ed97",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/panama/": {
-    "hash": "63dc36ed423d4364827e33e66106d7ba05b4fe80590fb4b3e509ddf92bb79ec8",
+    "hash": "a4c9549a786a4b86df3c860a50d262d47207a810056dc0e5c56e205d6c15caef",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/philippines/": {
-    "hash": "3358d31a27fc4963cb1e5c5c1afc8ff6e4e611844fabf71e248b893cfb046da6",
+    "hash": "42a573bf8cdedc06fbfe4fd5a08b66db5bf96ee129fa5eef61685d046f419d97",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/portugal/": {
-    "hash": "f0b695e1590eb365b48fad7c55a382eabe6bee91ebaebb4d555b2cc4691437e1",
+    "hash": "a352ad4b1c9f8758650b3ba6519359186015b43f78db5a5f5e8b8dfb0148b700",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/romania/": {
-    "hash": "b989977be48e987e946664b29885d03d7373d4630ee0f1d491f3faa9bb6b8151",
+    "hash": "eb80a6050a5980975a81958d3a412b49606fb41e2498ee2a8971d1c4fd88049d",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/seychelles/": {
-    "hash": "70ffb5a4cfd1df809bbd6e6e0ce9c070f0fe1b35baa384bc0ca77dfd40ca8ce6",
+    "hash": "a932c4116f8bf62dec59be00bfe9d96d3f8a095ad980f22fbc2a2f65339b841a",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/slovenia/": {
-    "hash": "7f5df0a308263e65687bc67e45387d9f1f431178b9526aa0674d843a87143fac",
+    "hash": "c8c5fd53ff5126044ade3ef49ff056d55ca65fdc8a16b15131a86c3604257718",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/south-africa/": {
-    "hash": "28a6d867baa16ead1a6e12c2021ef854a8e6a2e454e0ac46c4577b71a40ce921",
+    "hash": "7ace9a9b778661745ccabf9da062a5cab9f3d8ca5c65fcd51a7642574cfbcc34",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/south-korea/": {
-    "hash": "5cfc4c7ae61e75e2afa6bdcb81987af00e9481e1c6e51ea4f3566e272df76e8f",
+    "hash": "2629bd83020134b6e3b7e37224aa60b682f4596816e78a884907e0ecd906fde8",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/spain/": {
-    "hash": "50daf175626d29adc71607300dbf2900f2bd122dd612b2bb8d356fa7ca261939",
+    "hash": "094bea5312fb5a710e2c6f229f1d1893400262d778fbb717cf2567c2a12ffdbb",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/sri-lanka/": {
-    "hash": "f812211d546f33714e85eb75d7024f06075f1c0abf3d0aa067a73c1924063607",
+    "hash": "f3fef665cf30bcda33b1d79f6ab081e2c55ddedae2ee7aa4cc58b0f7a1cefc77",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/taiwan/": {
-    "hash": "92e76c84a85073e2ed2529e9eb692b0fba4163bbcf1a8700c9eff34cebb7abb5",
+    "hash": "34a10ebebb9cf81142370813a5daf15dd4298ee96412d68093369c5591b09e3a",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/thailand/": {
-    "hash": "99480a5999c775affc1561f376ce293f7fbf39a80559845e91cc7bee078d2e33",
+    "hash": "ab43bc8fad178ff516123925336c25c66d289ab50038e51caec2ef0cdad5ae88",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/turkiye/": {
-    "hash": "2e5149ac5e8493bbe3fd2e5ae7f97add74e2246a9b0bb39d7db438ce8ecbb203",
+    "hash": "8e429f5efa8c41190a81f143537f47f0e54dece208af8720d431140238c3719f",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/united-arab-emirates/": {
-    "hash": "40b75b57f949538618d453f8ddd8229f6bf68b237735348385334b1ec0cc38be",
+    "hash": "bade0530029625d983b51f26936f2a379bb37d038cd57179cf0cbe009d9eef28",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/uruguay/": {
-    "hash": "54673b6b5865c45e7e4118c6efd819f669b18f535e511f51a50b0dd800a181e0",
+    "hash": "f140bbf5b75c462490e9e33fafa210a507017291e2de4dd2962e725279d7d170",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/countries/vietnam/": {
-    "hash": "dc084bd4ec0c6ba87b4d8cf2e046cb51d16fbbaf8adea85d6e732dad080862f7",
+    "hash": "eb7d28f8c11e17111971c9da83217d8bb6e719203591a9b78e2c40bacc6d127b",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/data/": {
-    "hash": "5c23efdc1d4c9b96f0b30d0631b199f389e22b79176cae09bdfbdd8b6c18830d",
+    "hash": "530f929d1bdc5bc950f3e7f77c802c4cbf15e1430ceff1c331aadaca4157bf7f",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/digital-nomad-visa-africa/": {
-    "hash": "61e35ae9b3256e807c11d7826dbab8a5e389f0d143b3a2ea844d79b34ac3afe1",
+    "hash": "97ffd4bd24078698fc34597072b8223240651df6654b84a35e9c50a1247fe614",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/digital-nomad-visa-asia/": {
-    "hash": "922724823633b831f23d2dca6dbf141a0c5aa0788e6491d51dc05d306b01cfb6",
+    "hash": "73432a8f26c0fc7c58746c986b3132e49164b77626711afcd57a28d3a363ff2f",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/digital-nomad-visa-caribbean/": {
-    "hash": "7f008d88aa9b5a1d20c987c073f19b50b3fdceacd111c2750bce2255da75e702",
+    "hash": "845bc92e168cf106f2472299d3777612dadf87af0cd8d5e95cce87fe4bbd679e",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/digital-nomad-visa-europe/": {
-    "hash": "73827794bd258b782d3e162dde96dd0a60092d6f03ddb0005cdb5a0b098791c7",
+    "hash": "d6ca626d69a5ad893442cd0357a39b22ff8c9b39c89b2047e39c8153e80d61e5",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/digital-nomad-visa-latin-america/": {
-    "hash": "b93dc90985bb5018a73cb45ae1829fff8a9f5551e0668b987b9b13c04920e32c",
+    "hash": "251d0e7732dfa10208b4bc479acdfc5b5ed53bb4b5858b2bd69afbb11938a83e",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/digital-nomad-visa-under-1500/": {
-    "hash": "5e34e2eb05d8493b994aa9c41e249096951c049645a2079167ca75f78864b6ce",
+    "hash": "7d7f29963360c0a9e1216a6d9e94ae992505f96a673c3120a31af9134c198753",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/digital-nomad-visa-under-2000/": {
-    "hash": "7fecd3132a1fc1a7820e0f8a91494629dc578bc18c233ce5b4eede231b3d8f03",
+    "hash": "4147eb53a3fea4d2b2a45da2d47a27ce4d5c8c8ae3422443ecfef7ad5bdd830d",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/digital-nomad-visa-under-3000/": {
-    "hash": "f38109f0e13941f3d2422f88d6781a74290ed4899f8f792f2bdd8ca14699fed0",
+    "hash": "0f78b2f337033357f43d13e430034ff88b91c56baf861e86bb1065b0ce6c7381",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/digital-nomad-visas-apply-online/": {
-    "hash": "8fc876c19e14f293d40e840eddeb04c6c5ce70e0ddb1fc9dd0720c83f0482d3e",
+    "hash": "ae36a95975c4fef4d8b2de8c85e40df86b7947d66b1e4a617b4449dbdb5d3da6",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/digital-nomad-visas-for-families/": {
-    "hash": "bf018c01a6df616a3fcb3032550d20741fa3e437ae364947ab27d3125b3211f4",
+    "hash": "b126273aaff57ff782d38a2dba83042781c88995bef296ecc9c7b44023c515ef",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/digital-nomad-visas-to-permanent-residency/": {
-    "hash": "d5884841024649976b6507b44879cad0559a4527065930b7d472ec63b4b737fc",
+    "hash": "b290c8fde944d9a0b8a823b2a50aee50587cbb7488fedfeb51b61490c9914df4",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/disclaimer/": {
-    "hash": "41a66fb1a57711d28ca8390f07cf9fb328d86903470b56abaf44f6215dfd1780",
+    "hash": "5053d08b94bfdefa18ddbac0a693e356a194a167b2241b5c55557fe1a8008762",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/easiest-digital-nomad-visas/": {
-    "hash": "f7e2ba07fe568b3a28a0f528dd5cee85c29ceb604777b218f9befd2b72072e09",
+    "hash": "5fa7e52d729b02a50aa45aadd4186fe485e8fc0a1a8741a8c702ca46dfac7a6a",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/income-requirements/": {
-    "hash": "ebcf5ce9e96c05c25a7d4d00f727c8122437bd91d09291c609e75994fbf9858c",
+    "hash": "268dd1521ad5a355e68c85e60e24b467a279b6887c9e2f432d2cdc3ea94307d8",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/newsletter/": {
-    "hash": "7a9316e9ac5848b682f36ffbaaeb80bf2d4493821d2f85501c1e85e106a3d661",
+    "hash": "48bfa13c99fc4e87e0e103d38dc60d378542e144a9ef019fa48121a42f5f8bd7",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/privacy/": {
-    "hash": "587db627e3b02eea2513e6af492b7aa546ba04192875bcd64d06e593f4f1f65a",
+    "hash": "d0128a9aa7e542acfc2ccc0f31d84d1f8bbe72656d2a9e1fe5a32827a5ea988e",
     "lastmod": "2026-12-31"
   },
   "https://thinkingman013-spec.github.io/nomad-visa-index/tools/income-finder/": {
-    "hash": "2e1dc446a46960fdd6fd93b34e28be3a312a4c363e900cc20d7d69f41c5ab17e",
+    "hash": "e56b8a79614c343b712b99649f52c5de5021632cc70e2bb13ebacab2f38ad6c2",
     "lastmod": "2026-12-31"
   }
 }

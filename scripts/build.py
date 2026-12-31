@@ -229,7 +229,7 @@ def layout(
     config = load_config()
     verification = (config.get("googleSiteVerification") or "").strip()
     verification_tag = (
-        f'<meta name="google-site-verification" content="{e(verification)}">'
+        f'<meta name="google-site-verification" content="{e(verification)}" />'
         if verification
         else ""
     )
