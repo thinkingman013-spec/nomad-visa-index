@@ -451,6 +451,38 @@
       "what_changed": "Income entry updated from official source: At least US$5,000 income over the previous year, plus at least US$3,000 in a bank account. Previous: No income minimum",
       "source_url": "https://mlsp.gov.kg/ru/2025/12/16/v-kyrgyzskoj-respublike-zapushhena-elektronnaya-platforma-dlya-podachi-hodatajstv-inostrannymi-grazhdanami-na-prisvoenie-statusa-czifrovoj-kochevnik-digital-nomad/",
       "confidence": "high"
+    },
+    {
+      "date": "2027-01-01",
+      "country": "Barbados",
+      "change_type": "status change",
+      "what_changed": "Status changed from active to paused as a precaution: official approval ran until 31 Dec 2026 and no official extension into 2027 was found. The official application form is still displayed. Updated cells: status, last_verified, confidence, notes.",
+      "source_url": "https://barbadoswelcomestamp.bb/",
+      "confidence": "low"
+    },
+    {
+      "date": "2027-01-01",
+      "country": "Portugal",
+      "change_type": "verification",
+      "what_changed": "Replaced the AIMA link, whose official address looks truncated, with the official regulation confirming the income rule; set 2027 income to €3,880/month. Updated cells: official_source_url, min_income_monthly_usd, income_original, last_verified, confidence, notes.",
+      "source_url": "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171",
+      "confidence": "high"
+    },
+    {
+      "date": "2027-01-01",
+      "country": "Albania",
+      "change_type": "verification",
+      "what_changed": "Added the official e-Albania unique permit page and its processing time. Updated cells: official_source_url, processing_time, last_verified, confidence, notes.",
+      "source_url": "https://e-albania.al/ServiceDetails/15146",
+      "confidence": "medium"
+    },
+    {
+      "date": "2027-01-01",
+      "country": "Colombia",
+      "change_type": "verification",
+      "what_changed": "Added the official Cancillería source, 2027 income, family rule, fees and insurance requirement. Updated cells: official_source_url, income_original, family_income_rules, application_fee_usd, health_insurance_required, last_verified, confidence, notes.",
+      "source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/necesito-un-visa",
+      "confidence": "high"
     }
   ]
 }
