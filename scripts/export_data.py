@@ -37,7 +37,6 @@ VISA_COLUMNS = [
     "secondary_source_url",
     "last_verified",
     "confidence",
-    "notes",
 ]
 CHANGE_COLUMNS = [
     "date",

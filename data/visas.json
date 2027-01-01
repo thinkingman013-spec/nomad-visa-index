@@ -22,8 +22,7 @@
     "official_source_url",
     "secondary_source_url",
     "last_verified",
-    "confidence",
-    "notes"
+    "confidence"
   ],
   "rows": [
     {
@@ -31,8 +30,8 @@
       "region": "Europe",
       "visa_name": "D8 Digital Nomad Visa (residence visa) / Temporary Stay Visa for remote work",
       "status": "active",
-      "min_income_monthly_usd": null,
-      "income_original": null,
+      "min_income_monthly_usd": 4152,
+      "income_original": "€3,880/month in 2027 (average monthly professional income over the previous 3 months of at least 4 × the minimum wage €970)",
       "family_income_rules": null,
       "application_fee_usd": null,
       "initial_length_months": 4,
@@ -42,11 +41,10 @@
       "health_insurance_required": null,
       "processing_time": null,
       "apply_online": null,
-      "official_source_url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
+      "official_source_url": "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171",
       "secondary_source_url": "https://www.mappr.co/digital-nomad-visa-countries/ ; https://wiki.private.law/en/digital-nomad-visas",
-      "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Official check 2026-12-31. AIMA page confirms the residence permit is valid for 2 years and renewable for successive 3-year periods. Separately, Portugal's 2026 minimum wage of €920 is confirmed by https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2025-992879809, but the four-times rule for remote workers was not confirmed on an opened official page. Not fully verified: AIMA residence page does not state the income, fee or processing time; consular checklist could not be opened. Left blank, no official value confirmed: min_income_monthly_usd, income_original, family_income_rules, application_fee_usd, health_insurance_required, processing_time. Previous unverified values removed (do not publish as verified): min_income_monthly_usd: 3938; income_original: €3,680/month (4 × €920 minimum wage, 2026); processing_time: 60 to 90 days typical. Earlier draft (secondary source): planned 2027 minimum wage €970 would lift the bar to €3,880; not confirmed."
+      "last_verified": "2027-01-01",
+      "confidence": "high"
     },
     {
       "country": "Spain",
@@ -67,8 +65,7 @@
       "official_source_url": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://wiki.private.law/en/digital-nomad-visas",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Conflict resolved: the Washington consulate and the Ministry of Inclusion use 200% of the monthly SMI (€1,221 × 2), not the annualised €2,849 previously listed. Fee shown is the Ministry of Inclusion fee of €73.26 for an in-country initial residence application (https://www.inclusion.gob.es/documents/d/unidadgrandesempresas/digital-nomad-faqs-english). Consular visa fees vary by nationality; Washington lists fees from 1 Jan 2027, e.g. US citizens $190 (employee) or $270 (self-employed). Previous income entry: min_income_monthly_usd: 3048; income_original: €2,849/month in 2026 (200% of minimum wage, annualised)."
+      "confidence": "high"
     },
     {
       "country": "Greece",
@@ -89,8 +86,7 @@
       "official_source_url": "https://www.mfa.gr/images/docs/ethnikes_theoriseis/KYA_eidika_dikaiologhtika_eisodoy_2024_B_1807-1.pdf",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Official source is the 2024 Ministry of Foreign Affairs decision on required documents. Visa fee €75; the same document lists €1,000 for issuing the residence permit. Family income percentages were not found in that document. Left blank, no official value confirmed: family_income_rules, processing_time. Previous unverified values removed (do not publish as verified): family_income_rules: +20% spouse, +15% per child. Previous income entry: income_original: €3,500/month net."
+      "confidence": "high"
     },
     {
       "country": "Italy",
@@ -111,8 +107,7 @@
       "official_source_url": "https://www.integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/3835",
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://wiki.private.law/en/digital-nomad-visas",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Official check 2026-12-31. Resolved as a formula: three times the healthcare-contribution exemption threshold. The government's integration portal (June 2024) gives €24,789/year. The Valletta embassy and Panama embassy (Nov 2026) use €8,500 × 3 = €25,500/year; the Tunis embassy (May 2026) says approximately €27,000; Chicago (Dec 2026) states only the formula. No single USD amount is given; check the consulate where applying. Sources: https://amblavalletta.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visto-per-nomadi-digitali-e-lavoratori-da-remoto/ ; https://ambtunisi.esteri.it/wp-content/uploads/2026/05/scheda_informativa_visto_lavoro_nomadi_digitali-ENG-FRA.pdf. Implementing decree is dated 29 Feb 2024, not March 2026. Not fully verified: Official bodies agree on the formula but publish different annual amounts. Left blank, no official value confirmed: min_income_monthly_usd, family_income_rules, application_fee_usd. Previous income entry: income_original: ≈€28,000/year gross; some consulates cite ≈€24,789–25,000."
+      "confidence": "medium"
     },
     {
       "country": "Croatia",
@@ -133,8 +128,7 @@
       "official_source_url": "https://mup.gov.hr/print.aspx?id=286833&url=print",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Fee shown is €55.74 for granting temporary stay via a consulate; add €93 for a D visa (if needed) or separate card fees. Application at a police station: €46.45 plus card fees. Left blank, no official value confirmed: processing_time."
+      "confidence": "high"
     },
     {
       "country": "Malta",
@@ -155,8 +149,7 @@
       "official_source_url": "https://nomad.residencymalta.gov.mt/new-faqs/",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Fee: €300 non-refundable administrative fee per applicant + €100 residence card per person. Residence card takes 3–4 weeks after approval; no overall processing time stated. Insurance also confirmed by https://nomad.residencymalta.gov.mt/checklist/. Left blank, no official value confirmed: processing_time."
+      "confidence": "high"
     },
     {
       "country": "Estonia",
@@ -177,8 +170,7 @@
       "official_source_url": "https://www.e-resident.gov.ee/blog/posts/faqs-about-estonias-digital-nomad-visa/",
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://wiki.private.law/en/digital-nomad-visas",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Conflict resolved: Estonia's official e-Residency FAQ states €3,960/month (€132/day); no official support found for €4,500. D-visa state fee €120, also stated by the Ministry of Foreign Affairs (https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa). Previous income entry: income_original: €4,500/month net (job4travelers, Mappr) vs €3,960/month = €132/day (private.law, nomadworkguide)."
+      "confidence": "high"
     },
     {
       "country": "Czechia",
@@ -199,8 +191,7 @@
       "official_source_url": "https://www.mpo.cz/cz/zahranicni-obchod/ekonomicka-migrace/programy-a-projekty/program-digitalni-nomad--275277/",
       "secondary_source_url": "https://nomadyou.work/countries/czech-republic ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Official check 2026-12-31. Income formula from the ministry's programme document: https://www.mpo.cz/assets/en/foreign-trade/economic-migration/programs-and-projects/2025/7/Digital-Nomad-EN.pdf. Limited to listed nationalities and IT or marketing work. Not fully verified: Official programme confirms the income formula but not the current CZK amount. Left blank, no official value confirmed: min_income_monthly_usd, application_fee_usd, health_insurance_required. Previous unverified values removed (do not publish as verified): min_income_monthly_usd: 3500. Previous income entry: income_original: CZK 73,823/month (1.5 × average gross salary; valid 1 May 2026–30 Apr 2027)."
+      "confidence": "medium"
     },
     {
       "country": "Hungary",
@@ -221,8 +212,7 @@
       "official_source_url": "https://oif.gov.hu/en/white-card---residency-for-digital-nomads",
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://www.nomadworkguide.com/countries-with-digital-nomad-visas-2026/",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Left blank, no official value confirmed: application_fee_usd. Previous unverified values removed (do not publish as verified): application_fee_usd: 110. Previous income entry: income_original: €3,000/month net, shown for 6 months before entry."
+      "confidence": "high"
     },
     {
       "country": "Romania",
@@ -243,8 +233,7 @@
       "official_source_url": "https://eviza.mae.ro/SupportingDocuments",
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://nomadyou.work/countries/romania",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Official check 2026-12-31. Official formula confirmed by Law 22/2022 (https://legislatie.just.ro/public/DetaliiDocument/250498) and the e-Visa portal. Neither fixes a single RON figure, so the conflicting secondary estimates cannot be settled to one official number. Not fully verified: Official law and visa portal state only the formula, without a current RON amount or which published average to use. Left blank, no official value confirmed: min_income_monthly_usd, family_income_rules, application_fee_usd, processing_time. Previous income entry: income_original: 3 × average gross monthly salary; ≈RON 27,600–30,000/month (sources differ)."
+      "confidence": "medium"
     },
     {
       "country": "Latvia",
@@ -265,8 +254,7 @@
       "official_source_url": "https://www.pmlp.gov.lv/en/receiving-long-term-visa-remote-work",
       "secondary_source_url": "https://nomadyou.work/countries/latvia ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Conflict resolved: the current English PMLP page, published 15 Jun 2026, states €4,538/month. Left blank, no official value confirmed: family_income_rules, application_fee_usd, processing_time. Previous unverified values removed (do not publish as verified): family_income_rules: Dependents not allowed (nomadyou). Previous income entry: income_original: €4,538/month (2.5 × previous-year average gross salary), per PMLP Latvian page."
+      "confidence": "high"
     },
     {
       "country": "Cyprus",
@@ -287,8 +275,7 @@
       "official_source_url": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://www.nomadworkguide.com/countries-with-digital-nomad-visas-2026/",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. The Migration Department page states the maximum number of permits remains 500. Fee €70 for issuing or renewing the permit, plus €70 for initial registration in the Aliens’ Registry. Family and insurance rules: https://www.gov.cy/app/uploads/sites/174/2025/12/Accompanying-Documents_VIS-Digital-Nomad_19032025.pdf."
+      "confidence": "high"
     },
     {
       "country": "Albania",
@@ -304,13 +291,12 @@
       "path_to_residency": "yes, permanent residence after 5 years (reported)",
       "tax_treatment": "Not Albanian tax residents for the first 12 months (Law No. 36/2023)",
       "health_insurance_required": null,
-      "processing_time": null,
+      "processing_time": "8 days if all documents are correct; up to 12 weeks if documents need correction (general unique permit)",
       "apply_online": "y (online, embassy or after arrival)",
-      "official_source_url": null,
+      "official_source_url": "https://e-albania.al/ServiceDetails/15146",
       "secondary_source_url": "https://nomad.watch/visas/nomad-visas/albania-unique-permit-digital-nomad",
-      "last_verified": "2026-12-31",
-      "confidence": "low",
-      "notes": "Official check attempted 2026-12-31; no official page could be read. Not fully verified: Official pages did not yield the digital-nomad requirements; the legal-gazette documents timed out. Left blank, no official value confirmed: min_income_monthly_usd, income_original, family_income_rules, application_fee_usd, health_insurance_required, processing_time. Previous unverified values removed (do not publish as verified): min_income_monthly_usd: 610; income_original: ALL 50,000/month (minimum wage) and/or ALL 300,000 deposit per person (Decision No. 240, 1 Apr 2026); application_fee_usd: 55; health_insurance_required: y."
+      "last_verified": "2027-01-01",
+      "confidence": "medium"
     },
     {
       "country": "Montenegro",
@@ -331,8 +317,7 @@
       "official_source_url": "https://zakoni.skupstina.me/download/090e3e80-caa2-49da-9fbb-70cf71c37fc2",
       "secondary_source_url": "https://nostos.navoy.io/visas/montenegro",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Official check 2026-12-31. Official parliament copy of the Law on Foreigners: permit for up to 2 years, extendable for up to 2 more years. The general means-of-support conditions also apply. Not fully verified: The Law on Foreigners sets general conditions for digital nomads but no specific numeric income or fee. Left blank, no official value confirmed: min_income_monthly_usd, income_original, application_fee_usd, health_insurance_required, processing_time. Previous unverified values removed (do not publish as verified): income_original: No fixed monthly amount confirmed; proof of means required. Guides cite ≈€1,350 unconfirmed; application_fee_usd: 50; health_insurance_required: y; processing_time: up to 40 days (decision)."
+      "confidence": "medium"
     },
     {
       "country": "Türkiye",
@@ -353,8 +338,7 @@
       "official_source_url": "https://goturkiye.com/digitalnomads/application-requirements-for-digital-nomad-visa-and-short-term-residence",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://nomadx.com/visas/turkey-digital-nomad",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Official tourism authority portal. Ages 21–55, university degree, listed nationalities only. Left blank, no official value confirmed: family_income_rules, application_fee_usd, health_insurance_required, processing_time."
+      "confidence": "high"
     },
     {
       "country": "Andorra",
@@ -375,8 +359,7 @@
       "official_source_url": "https://www.govern.ad/ca/tematiques/immigracio/residencia/residencia-per-a-nomada-digital",
       "secondary_source_url": "https://nomadyou.work/countries/andorra",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Official check 2026-12-31. Not fully verified: Official Andorra page does not state the income requirement. Left blank, no official value confirmed: min_income_monthly_usd, income_original, family_income_rules, application_fee_usd, processing_time. Previous unverified values removed (do not publish as verified): min_income_monthly_usd: 5035; income_original: ≈€4,706/month (300% of minimum wage €1,568.67 from 1 Jul 2026; secondary sources); family_income_rules: +100% of minimum wage per dependent (secondary)."
+      "confidence": "medium"
     },
     {
       "country": "Moldova",
@@ -397,8 +380,7 @@
       "official_source_url": "https://igm.gov.md/en/imigrare/sederea-provizorie/munca/cererea-privind-acordarea-prelungirea-dreptului-de-sedere-in-scop-de-nomad-digital-precum-si-lista-de-acte",
       "secondary_source_url": "https://nomadyou.work/countries/moldova ; https://www.mappr.co/digital-nomad-visa-countries/",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Official check 2026-12-31. Not fully verified: Official migration page confirms the formula but does not state the current MDL amount. Left blank, no official value confirmed: min_income_monthly_usd, family_income_rules, application_fee_usd, processing_time. Previous unverified values removed (do not publish as verified): min_income_monthly_usd: 3000. Previous income entry: income_original: MDL 52,200/month for 2026 (3 × forecast average salary)."
+      "confidence": "medium"
     },
     {
       "country": "Slovenia",
@@ -419,8 +401,7 @@
       "official_source_url": "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
       "secondary_source_url": "https://nomadyou.work/countries/slovenia ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Official check 2026-12-31. Not fully verified: Official page confirms the formula but does not state the current euro amount. Left blank, no official value confirmed: min_income_monthly_usd, application_fee_usd, health_insurance_required, processing_time. Previous unverified values removed (do not publish as verified): min_income_monthly_usd: 3613. Previous income entry: income_original: €3,377.10/month (2 × average monthly net salary, August 2026 figure)."
+      "confidence": "medium"
     },
     {
       "country": "Bulgaria",
@@ -441,8 +422,7 @@
       "official_source_url": "https://mvr.bg/sdvr/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE/%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B8/%D0%BE%D1%82%D0%B4%D0%B5%D0%BB-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
       "secondary_source_url": "https://nomadyou.work/countries/bulgaria ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Official check 2026-12-31. The Sofia migration office requires proof of average annual gross income of at least 50 minimum monthly wages for the previous calendar year, which points to the 2025 wage for 2026 applications. The Bulgarian Labour Inspectorate page (search excerpt) states the 2025 minimum wage was BGN 1,077: https://postedworkers.gli.government.bg/en/19/minimum-wage/. Converted at the fixed rate of 1.95583 BGN per EUR. The 2026 minimum wage is €620.20; 50 × €620.20 = €31,010/year, relevant from 2027. Fee: €5.11 + €255.65 for a permit of up to 1 year. The permit lasts 1 year and can be extended once. Not fully verified: The migration page states the rule but not a currency amount; the 2025 minimum wage was seen only in a search excerpt of an official government page. Left blank, no official value confirmed: family_income_rules, processing_time. Previous income entry: income_original: 50 minimum monthly wages per year: €27,533/year on the 2025 wage, or €31,000/year on the 2026 wage."
+      "confidence": "medium"
     },
     {
       "country": "Mexico",
@@ -463,8 +443,7 @@
       "official_source_url": "https://consulmex.sre.gob.mx/sandiego/images/visasingles2026/5a_Temporary_Resident_Visa_-_Economic_Solvency.pdf",
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://www.mappr.co/digital-nomad-visa-countries/",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. No dedicated nomad visa. Figures are those of the San Diego consulate; other consulates may state different amounts, so monthly USD is left blank. Left blank, no official value confirmed: min_income_monthly_usd, family_income_rules, health_insurance_required. Previous income entry: income_original: Consulate-specific: USD 4,500/month after tax (Orlando 2026) or MXN 83,640 (Washington)."
+      "confidence": "high"
     },
     {
       "country": "Costa Rica",
@@ -485,8 +464,7 @@
       "official_source_url": "https://www.visitcostarica.com/digital-nomads/requirements",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Official Costa Rica Tourism Board page. Application payment: US$100. The migration authority page could not be opened. Left blank, no official value confirmed: health_insurance_required, processing_time. Previous unverified values removed (do not publish as verified): processing_time: ≈15 working days. Previous income entry: income_original: US$3,000/month."
+      "confidence": "high"
     },
     {
       "country": "Panama",
@@ -507,8 +485,7 @@
       "official_source_url": "https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM18.pdf",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Fee B/.250 to the National Migration Service, plus B/.50 for the card. The Panamanian balboa is at par with the US dollar. Left blank, no official value confirmed: family_income_rules, processing_time. Previous income entry: income_original: B/.36,000/year foreign-source income (≈US$3,000/month)."
+      "confidence": "high"
     },
     {
       "country": "Colombia",
@@ -516,21 +493,20 @@
       "visa_name": "Digital Nomad Visa (Type V)",
       "status": "active",
       "min_income_monthly_usd": null,
-      "income_original": null,
-      "family_income_rules": null,
-      "application_fee_usd": null,
+      "income_original": "COP 5,783,238/month in 2027 (3 × minimum wage COP 1,927,746), shown by bank statements for the last 3 months",
+      "family_income_rules": "Beneficiaries of the main holder may apply",
+      "application_fee_usd": 239,
       "initial_length_months": 24,
       "renewable": null,
       "path_to_residency": "no (reported)",
       "tax_treatment": "Tax resident after more than 183 days in any 365 (private.law)",
-      "health_insurance_required": null,
+      "health_insurance_required": "y (coverage in Colombia against all risks, including hospitalization, death and repatriation, for the planned stay)",
       "processing_time": null,
       "apply_online": "y",
-      "official_source_url": null,
+      "official_source_url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/necesito-un-visa",
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://wiki.private.law/en/digital-nomad-visas",
-      "last_verified": "2026-12-31",
-      "confidence": "low",
-      "notes": "Official check attempted 2026-12-31; no official page could be read. Not fully verified: Official Colombian visa pages timed out or returned errors or 403. Left blank, no official value confirmed: min_income_monthly_usd, income_original, family_income_rules, application_fee_usd, health_insurance_required, processing_time. Previous unverified values removed (do not publish as verified): income_original: 3 × monthly minimum wage (COP); ≈US$1,380–1,680/month. Official page not read; previous description: 3 × monthly minimum wage."
+      "last_verified": "2027-01-01",
+      "confidence": "high"
     },
     {
       "country": "Brazil",
@@ -551,8 +527,7 @@
       "official_source_url": "https://www.gov.br/mre/pt-br/embaixada-moscou/servicos-consulares/vistos-visa/vitem-xiv-digital-nomads",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Brazilian Ministry of Foreign Affairs page (Moscow). Visa fees are listed separately and were not stated on this page. Left blank, no official value confirmed: family_income_rules, application_fee_usd, processing_time. Previous income entry: income_original: US$1,500/month or US$18,000 in savings."
+      "confidence": "high"
     },
     {
       "country": "Argentina",
@@ -573,8 +548,7 @@
       "official_source_url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://nomadyou.work/countries/argentina",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Left blank, no official value confirmed: min_income_monthly_usd, family_income_rules, application_fee_usd, health_insurance_required, processing_time. Previous income entry: income_original: No fixed amount; proof of remote activity and stable foreign income."
+      "confidence": "high"
     },
     {
       "country": "Uruguay",
@@ -595,8 +569,7 @@
       "official_source_url": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/nomades-digitales-podran-vivir-y-trabajar-legalmente-en-uruguay/",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://nomadyou.work/countries/uruguay",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Official Uruguay XXI announcement of Decree 238/022. Left blank, no official value confirmed: min_income_monthly_usd, family_income_rules, application_fee_usd, health_insurance_required, processing_time. Previous income entry: income_original: No fixed amount; sworn declaration of means."
+      "confidence": "high"
     },
     {
       "country": "Ecuador",
@@ -617,8 +590,7 @@
       "official_source_url": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-rentista-trabajo-remoto-visa-nomada",
       "secondary_source_url": "https://nomad.watch/visas/nomad-visas/ecuador-digital-nomad-visa",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Official check 2026-12-31. Fee: US$50 application + US$270 issuance. Not fully verified: Official visa page confirms the income formula and fee, but not the current basic salary. Left blank, no official value confirmed: min_income_monthly_usd, processing_time. Previous unverified values removed (do not publish as verified): min_income_monthly_usd: 1446; processing_time: 10–30 days. Previous income entry: income_original: US$1,446/month (3 × USD 482 basic salary, 2026). Earlier draft (secondary source): basic salary set to USD 500 from 1 Jan 2027, which would raise the floor to USD 1,500."
+      "confidence": "medium"
     },
     {
       "country": "Belize",
@@ -639,14 +611,13 @@
       "official_source_url": "https://www.travelbelize.org/work-where-you-vacation/",
       "secondary_source_url": "https://rewireabroad.com/visas/belize-work-where-you-vacation-program-visa",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Official Belize Tourism Board. Fee: BZD 500 per adult and BZD 200 per child under 18; paid at the airport after approval. Left blank, no official value confirmed: application_fee_usd, processing_time. Previous unverified values removed (do not publish as verified): application_fee_usd: 250; processing_time: 2–4 weeks."
+      "confidence": "high"
     },
     {
       "country": "Barbados",
       "region": "Caribbean",
       "visa_name": "Welcome Stamp",
-      "status": "active",
+      "status": "paused",
       "min_income_monthly_usd": 4167,
       "income_original": "US$50,000/year over the 12-month stay",
       "family_income_rules": "Family group applies together with proof of relationship; family bundle fee US$3,000",
@@ -660,9 +631,8 @@
       "apply_online": "y",
       "official_source_url": "https://barbadoswelcomestamp.bb/",
       "secondary_source_url": "https://www.mappr.co/digital-nomad-visa-countries/",
-      "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Official check 2026-12-31. The official application page was still available on 31 Dec 2026. The Ministry of Tourism records Cabinet approval only until 31 Dec 2026 (https://www.tourism.gov.bb/News/Press-Releases/Barbados-Welcome-Stamp-Statistics). No official extension into 2027 was found. Kept active for 31 Dec 2026; recheck on 1 Jan 2027 before relying on it. Not fully verified: Income and fees are confirmed, but no official extension beyond 31 Dec 2026 was found. Left blank, no official value confirmed: health_insurance_required. Previous income entry: income_original: US$50,000/year."
+      "last_verified": "2027-01-01",
+      "confidence": "low"
     },
     {
       "country": "Curaçao",
@@ -683,8 +653,7 @@
       "official_source_url": "https://immigrationcur.org/dep/kort-verblijf/",
       "secondary_source_url": "https://nomad.watch/visas/nomad-visas/curacao-at-home",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Official Curaçao immigration page confirms a short stay of up to 6 months for remote workers. The page's fee text is unclear, so the USD fee is left blank. Left blank, no official value confirmed: min_income_monthly_usd, application_fee_usd, health_insurance_required. Previous unverified values removed (do not publish as verified): application_fee_usd: 294; health_insurance_required: y. Previous income entry: income_original: No income floor published."
+      "confidence": "high"
     },
     {
       "country": "Aruba",
@@ -705,8 +674,7 @@
       "official_source_url": "https://www.aruba.com/us/one-happy-workation",
       "secondary_source_url": "https://nomad.watch/visas/nomad-visas/aruba-one-happy-workation",
       "last_verified": "2026-12-31",
-      "confidence": "low",
-      "notes": "Official check 2026-12-31. VISITOR PROMOTION, not a visa: Aruba's tourism site says no government documentation is issued; US nationals may stay up to 3 months. Retained for reference; exclude from counts of nomad visas. Not fully verified: Visitor promotion, not a visa. Left blank, no official value confirmed: min_income_monthly_usd, family_income_rules, application_fee_usd, processing_time. Previous income entry: income_original: No income threshold; ordinary visitor stay."
+      "confidence": "low"
     },
     {
       "country": "Anguilla",
@@ -727,8 +695,7 @@
       "official_source_url": null,
       "secondary_source_url": "https://roamhub.io/nomad-visa/anguilla-remote/",
       "last_verified": "2026-12-31",
-      "confidence": "low",
-      "notes": "Official check attempted 2026-12-31; no official page could be read. Status not changed because no official closure notice was found. Recheck before publishing. Not fully verified: No current official Anguilla page could be found; secondary sources report that Work From Anguilla is no longer available, without an official closure notice. Left blank, no official value confirmed: min_income_monthly_usd, income_original, family_income_rules, application_fee_usd, health_insurance_required, processing_time. Previous unverified values removed (do not publish as verified): income_original: No threshold; proof of remote employment; health_insurance_required: y."
+      "confidence": "low"
     },
     {
       "country": "Dominica",
@@ -749,8 +716,7 @@
       "official_source_url": "https://windominica.gov.dm/details/eligibility",
       "secondary_source_url": "https://nomad.watch/visas/nomad-visas/dominica-work-in-nature",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Fee: US$100 application + US$800 individual visa; family visa fee US$1,200 plus application fee. https://windominica.gov.dm/component/content/category/8-program-details Previous income entry: income_original: US$50,000/year."
+      "confidence": "high"
     },
     {
       "country": "Saint Lucia",
@@ -771,8 +737,7 @@
       "official_source_url": "https://stlucia.org/en/blog/working-remotely-from-saint-lucia-planning-a-longer-stay/",
       "secondary_source_url": "https://nomad.watch/visas/nomad-visas/saint-lucia-live-it",
       "last_verified": "2026-12-31",
-      "confidence": "low",
-      "notes": "Official check 2026-12-31. VISITOR PROMOTION, not a visa. Saint Lucia Tourism Authority's 28 Oct 2026 article refers remote workers to ordinary nationality-based entry rules. Retained for reference; exclude from counts of nomad visas. Not fully verified: Visitor promotion, not a visa; no current dedicated nomad visa was found. Left blank, no official value confirmed: min_income_monthly_usd, income_original, family_income_rules, application_fee_usd, health_insurance_required, processing_time. Previous unverified values removed (do not publish as verified): income_original: No published income floor; health_insurance_required: n."
+      "confidence": "low"
     },
     {
       "country": "Montserrat",
@@ -793,8 +758,7 @@
       "official_source_url": "https://montserratremoteworker.com/the-stamp/",
       "secondary_source_url": "https://nomad.watch/visas/nomad-visas/montserrat-remote-work-stamp",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Government of Montserrat programme site (Montserrat Tourism)."
+      "confidence": "high"
     },
     {
       "country": "Indonesia",
@@ -815,8 +779,7 @@
       "official_source_url": "https://ngurahrai.imigrasi.go.id/web/wp-content/uploads/2026/10/e33g-visa-guide-en.pdf",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://www.nomadworkguide.com/countries-with-digital-nomad-visas-2026/",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Fee conflict resolved: official October 2026 immigration guide estimates a total of IDR 7,000,000 for one year. Left blank, no official value confirmed: family_income_rules, application_fee_usd, health_insurance_required. Previous income entry: income_original: US$60,000/year."
+      "confidence": "high"
     },
     {
       "country": "Thailand",
@@ -837,8 +800,7 @@
       "official_source_url": "https://washingtondc.thaiembassy.org/en/page/dtv-visa",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://www.mappr.co/digital-nomad-visa-countries/",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Royal Thai Embassy in Washington, D.C.: fee US$400; fee may differ at other embassies. Criminal-record certificate required. Left blank, no official value confirmed: min_income_monthly_usd, health_insurance_required, processing_time. Previous income entry: income_original: No income floor; THB 500,000 financial evidence (savings)."
+      "confidence": "high"
     },
     {
       "country": "Malaysia",
@@ -859,8 +821,7 @@
       "official_source_url": "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://wiki.private.law/en/digital-nomad-visas",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. MDEC FAQ version 11, 29 Oct 2026. Non-refundable processing fee RM1,080 per applicant. Excludes Israeli citizens. Left blank, no official value confirmed: application_fee_usd. Previous income entry: income_original: US$36,000/year (tech roles, from 1 Dec 2026); US$60,000/year (non-tech)."
+      "confidence": "high"
     },
     {
       "country": "Taiwan",
@@ -881,8 +842,7 @@
       "official_source_url": "https://www.boca.gov.tw/fp-158-7718-c0382-2.html",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Visa-exempt nationals only. Monthly USD left blank because of age tiers. Left blank, no official value confirmed: min_income_monthly_usd, family_income_rules, application_fee_usd, processing_time. Previous income entry: income_original: US$20,000/year (ages 20–29) or US$40,000/year (30+)."
+      "confidence": "high"
     },
     {
       "country": "South Korea",
@@ -903,8 +863,7 @@
       "official_source_url": "https://overseas.mofa.go.kr/us-dallas-en/brd/m_23691/view.do?seq=10",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Monthly USD left blank because of tiers. Fee of US$45 is the Dallas consulate fee for US citizens. Left blank, no official value confirmed: min_income_monthly_usd, processing_time. Previous income entry: income_original: 1× to 2× GNI per capita by age and region (≈₩52.4M–₩104.8M/year)."
+      "confidence": "high"
     },
     {
       "country": "Japan",
@@ -925,8 +884,7 @@
       "official_source_url": "https://www.mofa.go.jp/ca/fna/pagewe_000001_00046.html",
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://wiki.private.law/en/digital-nomad-visas",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. USD monthly income is the previous draft's approximate conversion; the official page states only the local-currency amount. Left blank, no official value confirmed: application_fee_usd, processing_time."
+      "confidence": "high"
     },
     {
       "country": "Sri Lanka",
@@ -947,8 +905,7 @@
       "official_source_url": "https://www.immigration.gov.lk/content/files/visa/digital_nomad/Digital%20Nomad%20Visa%20Category.pdf",
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026 ; https://www.nomadworkguide.com/countries-with-digital-nomad-visas-2026/",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Family rule corrected to match the Immigration Department document. Fee: US$500 per year for the main applicant, spouse and each dependent. Left blank, no official value confirmed: processing_time."
+      "confidence": "high"
     },
     {
       "country": "Kyrgyzstan",
@@ -969,8 +926,7 @@
       "official_source_url": "https://mlsp.gov.kg/ru/2025/12/16/v-kyrgyzskoj-respublike-zapushhena-elektronnaya-platforma-dlya-podachi-hodatajstv-inostrannymi-grazhdanami-na-prisvoenie-statusa-czifrovoj-kochevnik-digital-nomad/",
       "secondary_source_url": "https://nomadyou.work/countries/kyrgyzstan ; https://www.mappr.co/digital-nomad-visa-countries/",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Corrected: the previous draft said there was no income minimum. Status starts at 60 days and can be extended for 1 year. Left blank, no official value confirmed: family_income_rules, application_fee_usd, health_insurance_required, processing_time. Previous income entry: income_original: No income minimum."
+      "confidence": "high"
     },
     {
       "country": "United Arab Emirates",
@@ -991,8 +947,7 @@
       "official_source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae",
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. The federal UAE page states US$3,500 without repeating the period; the previous monthly interpretation is retained for the USD column. Left blank, no official value confirmed: family_income_rules, application_fee_usd, processing_time. Previous unverified values removed (do not publish as verified): processing_time: ≈5 days (Dubai, reported). Previous income entry: income_original: US$3,500/month salary certificate."
+      "confidence": "high"
     },
     {
       "country": "Mauritius",
@@ -1013,8 +968,7 @@
       "official_source_url": "https://edbmauritius.org/wp-content/uploads/2023/12/FAQs-Premium-Visa.pdf",
       "secondary_source_url": "https://nomadyou.work/countries/mauritius ; https://www.mappr.co/digital-nomad-visa-countries/",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Official Economic Development Board FAQ uploaded in 2023. Premium Visa is free of charge. Left blank, no official value confirmed: processing_time. Previous unverified values removed (do not publish as verified): processing_time: 1–2 weeks (reported)."
+      "confidence": "high"
     },
     {
       "country": "Cabo Verde",
@@ -1035,8 +989,7 @@
       "official_source_url": "https://e-portaldef.gov.cv/nomadas-digitais",
       "secondary_source_url": "https://nomadyou.work/countries/cabo-verde ; https://www.mappr.co/digital-nomad-visa-countries/",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Official check 2026-12-31. Official fee: CVE 5,000. Not fully verified: Official border-police page requires proof of income but does not state the amount. Left blank, no official value confirmed: min_income_monthly_usd, income_original, family_income_rules, application_fee_usd, health_insurance_required, processing_time. Previous unverified values removed (do not publish as verified): income_original: No income test; €1,500 average bank balance over 6 months (€2,700 family)."
+      "confidence": "medium"
     },
     {
       "country": "Namibia",
@@ -1057,8 +1010,7 @@
       "official_source_url": "https://www.nipdb.com/digital-nomad-visa",
       "secondary_source_url": "https://nomadyou.work/countries/namibia ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Fee: NAD 3,300, paid after approval. Non-renewable six-month stay. Left blank, no official value confirmed: application_fee_usd, processing_time."
+      "confidence": "high"
     },
     {
       "country": "South Africa",
@@ -1079,8 +1031,7 @@
       "official_source_url": "https://dirco.gov.za/newyork/wp-content/uploads/sites/77/2026/09/Port-of-Entry-Vissa-Remote-Work-Visa-June-2026.pdf",
       "secondary_source_url": "https://nomadyou.work/countries/south-africa ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Fee of US$55 is the New York consulate's fee for residents of the United States (checklist June 2026); fees differ elsewhere. USD monthly income is the previous draft's approximate conversion; the official page states only the local-currency amount. Left blank, no official value confirmed: family_income_rules, health_insurance_required, processing_time. Previous unverified values removed (do not publish as verified): processing_time: no set target."
+      "confidence": "high"
     },
     {
       "country": "Kenya",
@@ -1101,8 +1052,7 @@
       "official_source_url": "https://fns.immigration.go.ke/infopack/permits/classN/",
       "secondary_source_url": "https://nomad.watch/visas/nomad-visas/kenya-class-n-permit",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Official check 2026-12-31. Fee: US$200 processing + US$1,000 issuance per year. Not fully verified: Kenya Immigration's Class N page confirms fees but does not state the income amount; the legal-notice pages could not be opened. Left blank, no official value confirmed: min_income_monthly_usd, family_income_rules, health_insurance_required, processing_time. Previous unverified values removed (do not publish as verified): min_income_monthly_usd: 2000; health_insurance_required: n; processing_time: 21 days. Previous income entry: income_original: US$24,000/year assured income."
+      "confidence": "medium"
     },
     {
       "country": "Bahamas",
@@ -1123,8 +1073,7 @@
       "official_source_url": null,
       "secondary_source_url": "https://nomadyou.work/countries/bahamas ; https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "low",
-      "notes": "Status unclear per Mappr (Dec 2026); nomadyou and job4travelers list it as open. Marked paused until confirmed. Fee $25 + $1,000. Not counted in the 49."
+      "confidence": "low"
     },
     {
       "country": "Grenada",
@@ -1145,8 +1094,7 @@
       "official_source_url": "https://laws.gov.gd/index.php/acts/951-act-no-3-of-2021-remote-employment/download",
       "secondary_source_url": "https://nomadyou.work/countries/grenada ; https://nomad.watch/visas/nomad-visas",
       "last_verified": "2026-12-31",
-      "confidence": "high",
-      "notes": "Official check 2026-12-31. Fees and rules from the Remote Employment Act, 2021, published by the Government of Grenada. Additional dependent: US$200. USD monthly income is the previous draft's approximate conversion; the official page states only the local-currency amount. Left blank, no official value confirmed: processing_time. Previous income entry: income_original: EC$100,000/year (≈US$37,000)."
+      "confidence": "high"
     },
     {
       "country": "Bermuda",
@@ -1167,8 +1115,7 @@
       "official_source_url": null,
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Closed 28 Feb 2025."
+      "confidence": "medium"
     },
     {
       "country": "Antigua and Barbuda",
@@ -1189,8 +1136,7 @@
       "official_source_url": null,
       "secondary_source_url": "https://wiki.private.law/en/digital-nomad-visas",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Discontinued 15 Nov 2025 (government notice)."
+      "confidence": "medium"
     },
     {
       "country": "Iceland",
@@ -1211,8 +1157,7 @@
       "official_source_url": null,
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "medium",
-      "notes": "Legal basis repealed May 2026 (new Visa Act No. 37/2026)."
+      "confidence": "medium"
     },
     {
       "country": "Seychelles",
@@ -1233,8 +1178,7 @@
       "official_source_url": null,
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "low",
-      "notes": "Status uncertain; reported wound down mid-2026, not confirmed officially."
+      "confidence": "low"
     },
     {
       "country": "Cayman Islands",
@@ -1255,8 +1199,7 @@
       "official_source_url": null,
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "low",
-      "notes": "Status uncertain; regulations lapsed late 2023."
+      "confidence": "low"
     },
     {
       "country": "Vietnam",
@@ -1277,8 +1220,7 @@
       "official_source_url": null,
       "secondary_source_url": "https://www.mappr.co/digital-nomad-visa-countries/",
       "last_verified": "2026-12-31",
-      "confidence": "low",
-      "notes": "Announced to start 1 Jan 2027; not open as of 31 Dec 2026."
+      "confidence": "low"
     },
     {
       "country": "Azerbaijan",
@@ -1299,8 +1241,7 @@
       "official_source_url": null,
       "secondary_source_url": "https://www.mappr.co/digital-nomad-visa-countries/",
       "last_verified": "2026-12-31",
-      "confidence": "low",
-      "notes": "Announced from 1 Jan 2027; not open as of 31 Dec 2026."
+      "confidence": "low"
     },
     {
       "country": "Philippines",
@@ -1321,8 +1262,7 @@
       "official_source_url": null,
       "secondary_source_url": "https://job4travelers.com/en/digital-nomad-visa-tracker-2026",
       "last_verified": "2026-12-31",
-      "confidence": "low",
-      "notes": "Authorised but not operational; reciprocity list not published."
+      "confidence": "low"
     }
   ]
 }

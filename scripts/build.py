@@ -17,7 +17,7 @@ SITE_BASE = "/nomad-visa-index"
 SITE_NAME = "Nomad Visa Index"
 NOT_STATED = "not officially stated"
 EXCLUDED_COUNTRIES = {"Anguilla"}
-BARBADOS_NOTE = "status under review after 31 Dec 2026"
+BARBADOS_NOTE = "paused as a precaution; no official 2027 extension found"
 
 MONTHS = {
     1: "Jan",
@@ -150,10 +150,9 @@ def renewable_flag(value) -> str:
 def program_bucket(row: dict) -> str:
     status = (row.get("status") or "").strip().lower()
     name = (row.get("visa_name") or "").lower()
-    notes = (row.get("notes") or "").lower()
     if status == "closed":
         return "closed"
-    if status == "paused" and ("announced" in name or notes.startswith("announced")):
+    if status == "paused" and "announced" in name:
         return "announced"
     if status == "paused":
         return "paused"
@@ -428,6 +427,15 @@ def barbados_note(row: dict) -> str:
     return ""
 
 
+def public_status_note(row: dict) -> str:
+    if row.get("country") == "Barbados":
+        return (
+            "No official 2027 extension was found. Barbados is paused as a precaution. "
+            "This is not a closure."
+        )
+    return ""
+
+
 def compare_table(rows: list[dict], depth: int) -> str:
     body = []
     for row in rows:
@@ -522,7 +530,7 @@ def other_section(groups: dict[str, list[dict]], depth: int) -> str:
                 f' — {e(row.get("visa_name") or NOT_STATED)} '
                 f'<span class="badge {e(key)}">{e(key)}</span>'
                 f"{provenance(row)}"
-                f'<div class="muted">{e(display(row.get("notes")))}</div>'
+                f'{("<div class=\"muted\">" + e(public_status_note(row)) + "</div>") if public_status_note(row) else ""}'
                 "</li>"
             )
         blocks.append(f"<h3>{labels[key]}</h3><ul class=\"list-plain\">{''.join(lis)}</ul>")
@@ -631,11 +639,10 @@ def build_country(row: dict) -> str:
     ]
     figures = "".join(figure_block(label, value, row) for label, value in fields)
     review = ""
-    if row.get("country") == "Barbados":
-        review = f'<p class="note"><strong>{e(BARBADOS_NOTE)}.</strong> The master sheet keeps this program active as of 31 Dec 2026 and records that no official extension into 2027 was found.</p>'
+    status_note = public_status_note(row)
+    if status_note:
+        review = f'<p class="note"><strong>{e(BARBADOS_NOTE)}.</strong> {e(status_note)}</p>'
     notes = ""
-    if not blank(row.get("notes")):
-        notes = f'<section><h2>Verification notes</h2><p>{e(row["notes"])}</p>{provenance(row)}</section>'
     faqs = country_faqs(row)
     faq_html = "".join(
         f"<details class=\"faq\"><summary>{e(item['q'])}</summary><p>{item['a']}</p></details>"
@@ -996,7 +1003,7 @@ def build_about(active_count: int) -> str:
   <h2>Confidence</h2>
   <p>High means an official page confirms the main requirement and status. Medium means the row is consistent with secondary sources that cite official sources, or an official page confirms only part of the rule. Low means the row is conflicting, unclear, or the official page could not be read.</p>
   <h2>Barbados</h2>
-  <p>Barbados is shown as active with the note “{e(BARBADOS_NOTE)}”. The sheet records that official approval ran until 31 Dec 2026 and that no official extension was found.</p>
+  <p>Barbados is listed as paused with the note “{e(BARBADOS_NOTE)}”. No official 2027 extension was found. That pause is a precaution, not a closure. Internal verification notes are not published.</p>
   <h2>Updates</h2>
   <p>The site is regenerated from the committed data files. Those files were exported from the verified master sheet. The changes page is generated from the changes tab.</p>
   <h2>What this site does not do</h2>
@@ -1171,7 +1178,6 @@ COMPARE_PAIRS = [
     ("Malaysia", "Indonesia"),
     ("Mexico", "Costa Rica"),
     ("Costa Rica", "Panama"),
-    ("Barbados", "Dominica"),
     ("Brazil", "Argentina"),
 ]
 
@@ -1213,7 +1219,7 @@ def direct_answer(row: dict) -> str:
         f"The first grant lasts {duration}."
     )
     if row.get("country") == "Barbados":
-        text += f" Barbados is marked {BARBADOS_NOTE}."
+        text += " No official 2027 extension was found. The pause is a precaution, not a closure."
     return text
 
 

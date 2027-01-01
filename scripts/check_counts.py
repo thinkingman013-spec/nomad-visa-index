@@ -25,9 +25,18 @@ def main() -> None:
     shown = int(match.group(1))
     if shown != len(expected):
         raise SystemExit(f"Active count mismatch: page shows {shown}, data has {len(expected)}")
-    for banned in ("Aruba", "Saint Lucia", "Anguilla"):
+    for banned in ("Aruba", "Saint Lucia", "Anguilla", "Barbados"):
         if f'data-country="{banned}"' in html:
-            raise SystemExit(f"{banned} should not appear in homepage listings")
+            raise SystemExit(f"{banned} should not appear in the active homepage table")
+    if "Barbados" not in html or "no official 2027 extension" not in html.lower():
+        raise SystemExit("Homepage is missing the Barbados precaution note")
+    published = "\n".join(
+        path.read_text(encoding="utf-8")
+        for path in ROOT.rglob("*.html")
+    )
+    for phrase in ("Previous unverified", "do not publish as verified", "Verification notes"):
+        if phrase in published:
+            raise SystemExit(f"Published HTML contains internal note text: {phrase}")
     config = json.loads((ROOT / "data" / "site-config.json").read_text(encoding="utf-8"))
     raw_verification = config.get("googleSiteVerification") or []
     if isinstance(raw_verification, str):
